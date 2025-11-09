@@ -1,0 +1,14 @@
+/Users/lycoris/College/AppDev/assessment/bin/Debug/net9.0/assessment
+/Users/lycoris/College/AppDev/assessment/bin/Debug/net9.0/assessment.deps.json
+/Users/lycoris/College/AppDev/assessment/bin/Debug/net9.0/assessment.runtimeconfig.json
+/Users/lycoris/College/AppDev/assessment/bin/Debug/net9.0/assessment.dll
+/Users/lycoris/College/AppDev/assessment/bin/Debug/net9.0/assessment.pdb
+/Users/lycoris/College/AppDev/assessment/obj/Debug/net9.0/assessment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lycoris/College/AppDev/assessment/obj/Debug/net9.0/assessment.AssemblyInfoInputs.cache
+/Users/lycoris/College/AppDev/assessment/obj/Debug/net9.0/assessment.AssemblyInfo.cs
+/Users/lycoris/College/AppDev/assessment/obj/Debug/net9.0/assessment.csproj.CoreCompileInputs.cache
+/Users/lycoris/College/AppDev/assessment/obj/Debug/net9.0/assessment.dll
+/Users/lycoris/College/AppDev/assessment/obj/Debug/net9.0/refint/assessment.dll
+/Users/lycoris/College/AppDev/assessment/obj/Debug/net9.0/assessment.pdb
+/Users/lycoris/College/AppDev/assessment/obj/Debug/net9.0/assessment.genruntimeconfig.cache
+/Users/lycoris/College/AppDev/assessment/obj/Debug/net9.0/ref/assessment.dll
